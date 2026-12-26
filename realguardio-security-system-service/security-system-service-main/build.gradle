@@ -60,7 +60,8 @@ dependencies {
     componentTestImplementation 'org.testcontainers:testcontainers-junit-jupiter'
     componentTestImplementation "io.eventuate.examples.spring-authorization-server:authorization-server-test-containers:$eventuateExamplesSpringAuthorizationServerVersion"
     componentTestImplementation "io.eventuate.messaging.kafka:eventuate-messaging-kafka-testcontainers"
-    componentTestImplementation "io.eventuate.common:eventuate-common-testcontainers"
+    componentTestImplementation "io.eventuate.common.testcontainers:eventuate-common-testcontainers"
+    componentTestImplementation "io.eventuate.common.database:eventuate-common-database-testcontainers"
     componentTestImplementation "io.eventuate.tram.core:eventuate-tram-spring-commands"
     componentTestImplementation "io.eventuate.tram.core:eventuate-tram-spring-consumer-kafka"
     componentTestImplementation "io.eventuate.tram.core:eventuate-tram-spring-testing-support-producer-kafka"
@@ -88,6 +89,7 @@ dependencies {
     integrationTestImplementation 'org.testcontainers:testcontainers-junit-jupiter'
     integrationTestImplementation "io.eventuate.examples.spring-authorization-server:authorization-server-test-containers:$eventuateExamplesSpringAuthorizationServerVersion"
     integrationTestImplementation "io.eventuate.messaging.kafka:eventuate-messaging-kafka-testcontainers"
+    integrationTestImplementation "io.eventuate.common.database:eventuate-common-database-testcontainers"
 
 
 }

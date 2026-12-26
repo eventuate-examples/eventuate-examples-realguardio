@@ -57,7 +57,8 @@ dependencies {
     
     // Eventuate Testcontainers support
     endToEndTestImplementation platform("io.eventuate.platform:eventuate-platform-dependencies:$eventuatePlatformVersion")
-    endToEndTestImplementation 'io.eventuate.common:eventuate-common-testcontainers'
+    endToEndTestImplementation 'io.eventuate.common.testcontainers:eventuate-common-testcontainers'
+    endToEndTestImplementation 'io.eventuate.common.database:eventuate-common-database-testcontainers'
     endToEndTestImplementation 'io.eventuate.messaging.kafka:eventuate-messaging-kafka-testcontainers'
     endToEndTestImplementation "io.eventuate.platform.testcontainer.support:eventuate-platform-testcontainer-support-service:$eventuatePlatformTestContainerSupportVersion"
     endToEndTestImplementation "io.eventuate.cdc:eventuate-cdc-testcontainers"

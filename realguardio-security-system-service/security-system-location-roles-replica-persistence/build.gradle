@@ -11,7 +11,8 @@ dependencies {
     integrationTestImplementation project(':security-system-service-domain')
 
     integrationTestImplementation 'org.springframework.boot:spring-boot-starter-test'
-    integrationTestImplementation 'io.eventuate.common:eventuate-common-testcontainers'
+    integrationTestImplementation 'io.eventuate.common.testcontainers:eventuate-common-testcontainers'
+    integrationTestImplementation 'io.eventuate.common.database:eventuate-common-database-testcontainers'
     integrationTestImplementation 'org.assertj:assertj-core'
 
     integrationTestRuntimeOnly 'org.postgresql:postgresql'

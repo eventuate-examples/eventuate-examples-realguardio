@@ -23,7 +23,8 @@ dependencies {
     testImplementation 'io.eventuate.tram.core:eventuate-tram-test-util'
     testRuntimeOnly 'com.h2database:h2'
     
-    integrationTestImplementation 'io.eventuate.common:eventuate-common-testcontainers'
+    integrationTestImplementation 'io.eventuate.common.testcontainers:eventuate-common-testcontainers'
+    integrationTestImplementation 'io.eventuate.common.database:eventuate-common-database-testcontainers'
     integrationTestImplementation 'io.eventuate.messaging.kafka:eventuate-messaging-kafka-testcontainers'
     integrationTestImplementation 'io.eventuate.util:eventuate-util-test'
     integrationTestImplementation 'org.testcontainers:testcontainers'

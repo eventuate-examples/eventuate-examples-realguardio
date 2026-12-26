@@ -10,7 +10,7 @@ import io.eventuate.tram.testing.producer.kafka.events.DirectToKafkaDomainEventP
 import io.eventuate.tram.testing.producer.kafka.events.EnableDirectToKafkaDomainEventPublisher;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
-import io.eventuate.common.testcontainers.EventuateVanillaPostgresContainer;
+import io.eventuate.common.database.testcontainers.EventuateVanillaPostgresContainer;
 import org.springframework.boot.autoconfigure.EnableAutoConfiguration;
 import org.springframework.boot.test.context.SpringBootTest;
 import org.springframework.context.annotation.Configuration;

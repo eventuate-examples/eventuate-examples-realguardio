@@ -1,6 +1,6 @@
 package io.eventuate.examples.realguardio.securitysystemservice.locationroles.persistence;
 
-import io.eventuate.common.testcontainers.EventuateVanillaPostgresContainer;
+import io.eventuate.common.database.testcontainers.EventuateVanillaPostgresContainer;
 import io.eventuate.examples.realguardio.securitysystemservice.domain.RolesAndPermissions;
 import io.eventuate.examples.realguardio.securitysystemservice.locationroles.domain.LocationRole;
 import io.eventuate.examples.realguardio.securitysystemservice.locationroles.domain.LocationRolesRepository;

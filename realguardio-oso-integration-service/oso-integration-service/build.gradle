@@ -31,7 +31,8 @@ dependencies {
     componentTestImplementation "io.rest-assured:rest-assured:$restAssuredVersion"
     componentTestImplementation 'org.testcontainers:testcontainers-junit-jupiter'
     componentTestImplementation "io.eventuate.messaging.kafka:eventuate-messaging-kafka-testcontainers"
-    componentTestImplementation "io.eventuate.common:eventuate-common-testcontainers"
+    componentTestImplementation "io.eventuate.common.testcontainers:eventuate-common-testcontainers"
+    componentTestImplementation "io.eventuate.common.database:eventuate-common-database-testcontainers"
     componentTestImplementation "io.eventuate.tram.core:eventuate-tram-spring-testing-support-kafka-producer"
     componentTestImplementation "io.eventuate.tram.core:eventuate-tram-spring-testing-support-producer-kafka"
     componentTestImplementation "io.eventuate.tram.core:eventuate-tram-test-util"

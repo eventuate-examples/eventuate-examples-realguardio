@@ -23,7 +23,8 @@ dependencies {
     testRuntimeOnly 'com.h2database:h2'
 
     integrationTestImplementation 'org.springframework.boot:spring-boot-starter-test'
-    integrationTestImplementation 'io.eventuate.common:eventuate-common-testcontainers'
+    integrationTestImplementation 'io.eventuate.common.testcontainers:eventuate-common-testcontainers'
+    integrationTestImplementation 'io.eventuate.common.database:eventuate-common-database-testcontainers'
     integrationTestImplementation 'io.eventuate.messaging.kafka:eventuate-messaging-kafka-testcontainers'
     integrationTestImplementation 'io.eventuate.messaging.kafka:eventuate-messaging-kafka-producer'
     integrationTestImplementation "io.eventuate.tram.core:eventuate-tram-spring-testing-support-producer-kafka"

@@ -1,7 +1,7 @@
 package io.eventuate.examples.realguardio.customerservice.db;
 
-import io.eventuate.common.testcontainers.DatabaseContainerFactory;
-import io.eventuate.common.testcontainers.EventuateDatabaseContainer;
+import io.eventuate.common.database.testcontainers.DatabaseContainerFactory;
+import io.eventuate.common.database.testcontainers.EventuateDatabaseContainer;
 import io.eventuate.examples.realguardio.customerservice.customermanagement.domain.*;
 import io.eventuate.examples.realguardio.customerservice.customermanagement.eventpublishing.CustomerManagementEventPublishingConfiguration;
 import io.eventuate.examples.realguardio.customerservice.customermanagement.persistence.CustomerManagementJpaPersistenceConfiguration;
