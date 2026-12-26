@@ -4,6 +4,7 @@ pluginManagement {
         maven { url 'https://snapshots.repositories.eventuate.io/repository' }
     }
     plugins {
+        id 'io.eventuate.plugins.gradle.testing.compile-all' version "${eventuateTestPluginsVersion}"
         id 'io.eventuate.plugins.gradle.testing.component-tests' version "${eventuateTestPluginsVersion}"
     }
 }

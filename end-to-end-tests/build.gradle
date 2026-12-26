@@ -1,5 +1,6 @@
 plugins {
     id 'java'
+    id 'io.eventuate.plugins.gradle.testing.compile-all'
 }
 
 java {
@@ -118,10 +119,8 @@ test {
     useJUnitPlatform()
 }
 
-task compileAll {
-    description = 'Compiles all source sets'
-    group = 'build'
-    dependsOn compileJava, compileTestJava, compileEndToEndTestJava
+compileAll {
+    dependsOn 'endToEndTestClasses'
 }
 
 check.dependsOn endToEndTest

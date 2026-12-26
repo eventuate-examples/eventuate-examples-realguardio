@@ -1,3 +1,13 @@
+pluginManagement {
+    repositories {
+        gradlePluginPortal()
+        maven { url 'https://snapshots.repositories.eventuate.io/repository' }
+    }
+    plugins {
+        id 'io.eventuate.plugins.gradle.testing.compile-all' version "${eventuateTestPluginsVersion}"
+    }
+}
+
 rootProject.name = 'end-to-end-tests'
 
 includeBuild("../realguardio-oso-integration-service") {

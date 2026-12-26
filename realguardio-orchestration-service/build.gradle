@@ -13,6 +13,10 @@ buildscript {
     }
 }
 
+plugins {
+    id 'io.eventuate.plugins.gradle.testing.compile-all' apply false
+}
+
 allprojects {
     group = "io.realguardio.orchestration"
 }
@@ -20,6 +24,7 @@ allprojects {
 subprojects {
 
     apply plugin: "java-library"
+    apply plugin: "io.eventuate.plugins.gradle.testing.compile-all"
 
     java {
         toolchain {
@@ -66,19 +71,4 @@ subprojects {
             resolutionStrategy.cacheChangingModulesFor Integer.parseInt(System.getenv("GRADLE_CACHE_CHANGING_VERSIONS_IN_MINUTES")), 'minutes'
         }
 
-}
-
-task compileAll {
-	description = 'Compiles all main and test classes including integration and end-to-end tests'
-	group = 'build'
-
-	subprojects.each { subproject ->
-		dependsOn subproject.tasks.named('testClasses')
-		if (subproject.tasks.findByName('integrationTestClasses')) {
-			dependsOn subproject.tasks.named('integrationTestClasses')
-		}
-		if (subproject.tasks.findByName('componentTestClasses')) {
-			dependsOn subproject.tasks.named('componentTestClasses')
-		}
-	}
 }

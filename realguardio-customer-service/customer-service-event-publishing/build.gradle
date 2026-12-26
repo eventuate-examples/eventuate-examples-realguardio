@@ -27,3 +27,6 @@ contractTest {
     useJUnitPlatform()
 }
 
+compileAll {
+    dependsOn 'contractTestClasses'
+}

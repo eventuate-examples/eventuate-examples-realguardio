@@ -15,6 +15,7 @@ plugins {
 	id 'java-library'
 	id 'org.springframework.boot' version '4.1.1' apply false
 	id 'io.spring.dependency-management' version '1.1.7' apply false
+	id 'io.eventuate.plugins.gradle.testing.compile-all' apply false
 }
 
 allprojects {
@@ -29,6 +30,7 @@ allprojects {
 subprojects {
 	apply plugin: 'java-library'
 	apply plugin: 'io.spring.dependency-management'
+	apply plugin: 'io.eventuate.plugins.gradle.testing.compile-all'
 	
 	dependencyManagement {
 		imports {
@@ -78,25 +80,10 @@ project(':customer-service-main') {
 	}
 }
 
-task compileAll {
-	description = 'Compiles all main and test classes including integration and end-to-end tests'
-	group = 'build'
-
-	subprojects.each { subproject ->
-		dependsOn subproject.tasks.named('testClasses')
-		if (subproject.tasks.findByName('integrationTestClasses')) {
-			dependsOn subproject.tasks.named('integrationTestClasses')
-		}
-		if (subproject.tasks.findByName('componentTestClasses')) {
-			dependsOn subproject.tasks.named('componentTestClasses')
-		}
-	}
-}
-
 task precommitCheck {
 	group = 'build'
 
-	dependsOn 'compileAll'
+	dependsOn subprojects.collect { "${it.path}:compileAll" }
 	finalizedBy 'precommitTests'
 }
 
